@@ -2,7 +2,7 @@
 
 I'm a senior engineer in South Africa with over ten years of web and desktop work. I build prototypes that turn ideas into working systems, then make them hold up.
 
-**[Portfolio](https://kriyenkp.com)** · **[LinkedIn](https://www.linkedin.com/in/kkpadayachee/)** · **[Blog](https://blog.kriyenkp.com)** · **[YouTube](https://www.youtube.com/@KriyenKP)** · **[Twitch](https://www.twitch.tv/kriyenkp)** · **[Stack Overflow](https://stackoverflow.com/users/3723070)**
+**[Portfolio](https://kriyenkp.com)** · **[LinkedIn](https://www.linkedin.com/in/kkpadayachee/)** · **[Gallery](https://photography.kriyenkp.com)** · **[Blog](https://blog.kriyenkp.com)** · **[YouTube](https://www.youtube.com/@KriyenKP)** · **[Twitch](https://www.twitch.tv/kriyenkp)** · **[Stack Overflow](https://stackoverflow.com/users/3723070)**
 
 ## What I'm building
 
