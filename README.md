@@ -2,6 +2,8 @@
 
 I'm a senior engineer in South Africa with over ten years of web and desktop work. I build prototypes that turn ideas into working systems, then make them hold up.
 
+Unfortunately, most of my work is private and under NDA, so only my tinkering projects are available to view here. They're probably not a direct reflection of what I can do.
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-0b5a80.svg)](https://kriyenkp.com) [![Gallery](https://img.shields.io/badge/Gallery-0b5a80.svg?logo=googlephotos&logoColor=white)](https://photography.kriyenkp.com) [![Blog](https://img.shields.io/badge/Blog-0b5a80.svg?logo=rss&logoColor=white)](https://blog.kriyenkp.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kkpadayachee) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/3723070) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/kriyenkp) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@KriyenKP)
 
 ## What I'm building
